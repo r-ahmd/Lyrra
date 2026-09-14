@@ -37,7 +37,7 @@
 | Module | Description |
 |---|---|
 | `app` | Main Android application (Jetpack Compose + MVVM) |
-| `innertube` | YouTube InnerTube API client library |
+| `innertube` | YouTube InnerTube API client library For Streaming |
 
 **Key Libraries:**
 - **Media3** (ExoPlayer) — Audio playback engine
