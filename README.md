@@ -37,6 +37,7 @@
 | Module | Description |
 |---|---|
 | `app` | Main Android application (Jetpack Compose + MVVM) |
+| `innertube` | YouTube InnerTube API client library For Streaming |
 | `innertube` | YouTube InnerTube API client library For Streaming|
 
 **Key Libraries:**
