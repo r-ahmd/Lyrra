@@ -11,6 +11,10 @@
 </p>
 
 <p align="center">
+  Download The Latest APK from GitHub Release Section... Happy Lisntening   
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Android-11%2B-green?logo=android" alt="Android 11+"/>
   <img src="https://img.shields.io/badge/Kotlin-2.4-purple?logo=kotlin" alt="Kotlin"/>
   <img src="https://img.shields.io/badge/Jetpack_Compose-Material3-blue?logo=jetpackcompose" alt="Jetpack Compose"/>
