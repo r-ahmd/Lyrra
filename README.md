@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  Download The Latest APK from GitHub Release Section... Happy Lisntening   
+  Download The Latest APK from GitHub Release Section... Happy Listening   
 </p>
 
 <p align="center">
